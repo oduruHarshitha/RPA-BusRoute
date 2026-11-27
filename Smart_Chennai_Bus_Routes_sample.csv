@@ -1,0 +1,503 @@
+route_id,route_no,origin,destination,distance_km,scheduled_departure,duration_min,stops
+R000179,112,Tambaram,Guindy,5.9,14:30,24,13
+R000458,409C,Manali,Navalur,23.3,17:00,64,29
+R000224,377A,Guduvanchery,Velachery,7.4,07:45,30,31
+R000257,443B,Tambaram,Guindy,6.0,16:25,21,31
+R000465,479X,Guduvanchry,Velachery,8.0,17:50,33,29
+R000419,300M,Porur,Kilpauk,30.5,19:15,85,17
+R000319,563,Egmore,Adyar,25.6,18:10,82,42
+R000090,517C,Egmore,Adyar,26.1,13:25,95,37
+R000002,557,Tambaram,Guindy,5.7,17:10,16,44
+R000147,502B,Guindy,Tambaram,8.2,09:00,23,30
+R000282,511A,T. Nagar,Perambur,22.1,18:45,64,40
+R000193,150M,Tambaram,Guindy,6.3,10:40,20,10
+R000456,522,Tambaram,Guindy,6.0,14:15,23,30
+R000068,511A,Pallavaram,Porur,16.0,3:00 PM,53,34
+R000412,44B,Egmore,Adyar,24.4,17:50,84,23
+R000295,147X,T. Nagar,Perambur,20.1,10:50,79,22
+R000416,580X,Guindy,Tambaram,8.1,09:45,31,18
+R000437,385,Egmore,Adyar,27.2,13:20,95,12
+R000499,134B,Koyambedu,Thoraipakkam,12.8,10:10,36,26
+R000019,515M,T. Nagar,Perambur,21.3,20:35,85,32
+R000066,23B, Tambaram  ,Guindy,5.9,07:50,18,11
+R000481,397X,Guindy,Tambaram,8.3,13:15,28,22
+R000142,130,Guindy,Tambaram,8.7,07:30,34,37
+R000332,571A,T. Nagar,Perambur,20.9,08:25,69,24
+R000298,494C,Ennore,Vadapalani,26.0,07:35,85,36
+R000348,544B,Manali,Navalur,21.7,14:20,72,20
+R000104,408A,Tambaram,Guindy,6.4,06:45,20,23
+R000409,62,Egmore,Adyar,25.0,10:20,89,30
+R000227,297C,Porur,Kilpauk,29.3,20:40,82,24
+R000216,519,Egmore,Adyar,27.4,16:35,79,20
+R000346,203C,Vadapalani,Madhavaram,20.7,08:20,63,8
+R000180,33B,Porur,Kilpauk,28.9,12:00,88,38
+R000172,519C,Egmore,Adyar,27.2,10:30,85,34
+R000189,537B,Tambaram,Guindy,5.6,10:35,21,27
+R000195,9C,Vadapalani,Madhavaram,20.3,20:05,56,37
+R000056,512C,Pallavaram,Porur,15.1,19:10,64,25
+R000078,158C, Koyambedu  ,Thoraipakkam,11.8,18:55,43,44
+R000021,188,Navalur,Thiruvanmiyur,9.8,10:55,31,20
+R000162,514A,Egmore,Adyar,27.0,15:25,88,27
+R000237,36A,Guindy,Tambaram,7.8,14:05,27,43
+R000155,348A,Koyambedu,Thoraipakkam,13.2,05:55,43,10
+R000463,270M,T. Nagar,Perambur,20.8,17:40,71,33
+R000311,2M,Chromepet,CHENNAI CENTRAL,21.2,08:00,67,32
+R000153,151, Koyambedu  ,Thoraipakkam,12.9,17:00,42,8
+R000265,177,Chromepet,Chennai Central,20.5,16:40,77,35
+R000479,32,T. Nagar,Perambur,22.1,08:50,91,44
+R000174,388,Egmore,adyar,25.2,08:40,78,13
+R000278,252C,T. Nagar,Perambur,20.9,18:55,82,13
+R000417,254A,Guindy,Tambaram,8.4,17:50,32,28
+R000213,131B,T. Nagar,Perambur,21.5,20:45,60,26
+R000029,190A,Guindy,Tambaram,8.3,15:30,30,44
+R000177,284B,St. Thomas Mount,Broadway,28.7,09:05,81,11
+R000373,294B,Tambaram,Guindy,5.7,15:10,20,32
+R000025,270,Chromepet,Chennai Central,20.8,21:50,85,38
+R000384,595A,Chromepet,Chennai Central,20.8,20:50,66,30
+R000418,146X,Guindy,Tambaram,7.7,10:50,30,23
+R000399,315A,Pallavaram,Porur,15.1,16:55,63,33
+R000372,324M,Egmore,Adyar,27.4,18:10,91,21
+R000161,81,Chromepet,Chennai Central,22.6,07:25,72,43
+R000395,266,St Thomas Mount,Broadway,26.5,07:05,,13
+R000422,409X,Chromepet,Chennai Central,21.7,14:15,77,27
+R000391,503A,Guduvanchery,Velachery,8.0,12:10,22,13
+R000379,50X,T. Nagar,Perambur,22.4,8:00 AM,72,36
+R000101,143C,Chromepet,ChennaiCentral,22.0,16:05,60,28
+R000476,298,T. Nagar,Perambur,21.5,08:00,92,25
+R000217,73A,Vadapalani,Madhavaram,20.7,13:35,84,19
+R000156,93A,T. Nagar,Perambur,21.8,09:45,68,44
+R000231,104A,Pallavaram,Porur,15.0,15:35,54,42
+R000033,308B,St. Thomas Mount,Chroepet,6.8,16:50,21,13
+R000292,323C,Chromepet,Chennai Central,20.7,08:10,73,14
+R000383,91X,Tambaram,GUINDY,5.7,17:40,24,25
+R000477,189C,Navalur,Thiruvanmiyur,,20:10,30,20
+R900000,453,T. Nagar,Perambur,20.9,18:35,71,44
+R000334,295X,Tambaram,Guindy,6.2,13:55,21,17
+R000350,355,Chromepet,Chennai Central,20.8,8:00 AM,58,19
+R000067,489A,Chromepet,Chennai Central,21.5,09:25,69,13
+R000181,303X,Tambaram,Guindy,6.0,08:25,20,27
+R000041,134A,Guindy,Tambaram,8.4,09:10,30,42
+R000085,302X,Guindy,Tambaram,8.0,09:20,28,21
+R000460,400,Tambaram,Guindy,5.7,15:15,19,33
+R000042,325,Koyambedu,Thoraipakkam,12.4,06:00,38,16
+R000438,418,Tambaram,Tambaram,5.6,19:35,16,15
+R000370,202A,T. Nagar,Perambur,20.8,19:00,86,32
+R000359,104X,Guindy,Tambaram,8.8,19:20,35,44
+R000130,348X,Tambram,Guindy,6.4,17:20,19,27
+R000328,487M,Guindy,Tambaram,8.2,22:55,25,29
+R000110,470B,Porur,Kilpauk,27.2,06:25,87,41
+R000070,356M,Chromepet,Chennai Central,21.6,14:15,88,27
+R000015,329M,Vadapalani,Madhavaram,19.9,12:25,56,9
+R000353,483A,Navalur,Thiruvanmiyur,9.9,06:25,30,32
+R000377,590C,Guindy,Tambaram,8.3,22:05,30,24
+R000363,214C,Guindy,Tambaram,8.4,07:35,29,37
+R000444,285,Egmore,Adyar,27.5,20:05,96,11
+R000223,497X,Tambaram,Guindy,5.6,11:30,16,20
+R000013,154C,Vadapalani,Madhavaram,22.0,05:35,77,31
+R000396,536M,Guindy,Tambaram,7.7,18:10,22,30
+R000236,290M,T. Nagar,Perambur,20.9,07:05,58,41
+R000329,489X,Koyambedu,Thoraipakkam,12.0,19:45,49,33
+R000318,286M,Pallavaram,Porur,15.7,14:30,51,19
+R000038,14,Porur,Kipauk,27.1,20:30,85,30
+R000283,185,Koyambedu,Thoraipakkam,12.3,20:10,41,42
+R000003,337M,Tambaram,Guindy,6.2,16:00,20,11
+R000026,29X,Egmore,Adyar,27.5,05:50,79,28
+R000454,191X,Tambaram,Guindy,5.9,13:35,23,41
+R000132,221X,Tambaram,Guindy,5.9,21:50,16,23
+R000284,255,Tambaram,Guindy,5.9,08:25,17,40
+R000389,368B,Tambaram,Guindy,6.0,14:55,18,13
+R000355,205,Egmore,Adyar,24.2,09:45,68,23
+R000471,486C,Tambaram,Guindy,6.2,22:00,25,30
+R000397,254,Vadapalani,Madhavaram,19.9,08:15,69,15
+R000436,516C,Guindy,Tambaram,8.3,15:50,27,8
+R000368,93B,Tambaram,Guindy,6.1,17:05,20,39
+R000194,597,TAMBARAM,Guindy,5.8,06:40,18,18
+R000054,143X,Tambaram,Guindy,5.6,08:25,17,38
+R000338,480C,T. Nagar,Perambur,20.3,10:20,69,41
+R000259,412A,T. Nagar,Perambur,20.6,15:30,79,30
+R000286,393A,Chromepet,Chennai Central,21.1,10:25,58,15
+R000390,437A,Guindy,Tambaram,8.2,10:05,23,41
+R000121,438M,Guindy,Tambaram,8.8,17:50,34,42
+R000008,340C,Vadapalani,Madhavaram,21.1,15:30,63,16
+R000401,520M,vadapalani,Madhavaram,19.6,09:40,77,36
+R000410,275X,Guduvanchery,Velachery,7.8,13:20,24,39
+R000468,482M,Guindy,Tambaram,7.9,17:10,30,32
+R000184,486,Porur,Kilpauk,27.0,09:30,98,14
+R000200,26B,Koyambedu,Thoraipakkam,13.1,15:35,50,10
+R000118,303B,Chromepet,Chennai Central,21.7,5:35 PM,78,39
+R000226,362A,Chromepet,Chennai Central,22.4,16:50,63,8
+R000260,275M,Koyambedu,Thoraipakkam,12.2,05:40,35,41
+R000115,220B,Koyambedu,Thoraipakkam,12.4,17:55,53,24
+R000491,413C,Guindy, Tambaram  ,8.7,15:45,27,10
+R000069,253B,T. Nagar,Perambur,20.8,18:30,65,12
+R000485,389B,Egmore,Adyar,24.1,08:30,77,28
+R000443,480C,Tambaram,Guindy,,18:30,16,10
+R000340,380,navalur,Thiruvanmiyur,10.1,20:55,29,12
+R000323,163C,Tambaram,Guindy,5.6,08:00,16,40
+R000411,168A,T. Nagar,Perambur,21.9,14:20,93,30
+R000439,159B,Pallavaram,Porur,15.3,10:40,47,11
+R000277,347,Guindy,Tambaram,8.5,08:55,31,19
+R000071,150,T. Nagar,Perambur,20.1,07:35,57,33
+R000345,151C,Tambaram,Guindy,6.1,08:10,19,25
+R000461,328X,Egmore,Adyar,27.3,09:40,90,37
+R000151,198A,Koyambedu,Thoraipakkam,13.2,20:50,47,27
+R000135,253A,Guindy,Tambaram,8.8,15:20,27,26
+R000031,451C,TNagar,Perambur,22.1,10:45,69,38
+R000276,422X,Pallavaram,Porur,15.1,09:55,63,15
+R000011,343B,Guindy,Tambaram,8.4,18:35,26,14
+R000280,54M,Egmore,Adyar,27.1,08:05,116,40
+R000018,571C,Tambaram,Guindy,6.4,16:20,22,32
+R000482,137M,Chromepet,Chennai Central,20.5,15:50,82,20
+R000228,570,Koyambedu,Thoraipakkam,12.7,06:50,54,44
+R000229,269,Egmore,Adyar,26.5,15:35,101,16
+R000347,66M,Egmore,Adyar,25.2,07:20,75,16
+R000120,96M,Egmore,Adyar,25.0,18:10,95,39
+R000337,524,Tambaram,Guindy,6.2,19:10,23,36
+R000307,209A,Tambaram,Guindy,5.6,16:05,18,28
+R000166,391M,T. Nagar,Perambur,22.3,06:00,70,21
+R000285,417M,Egmore,Adyar,27.5,10:45,87,14
+R000215,591A,Tambaram,Guindy,5.7,16:55,17,36
+R000030,443C, Chromepet  ,Chennai Central,22.1,17:35,65,27
+R000493,66C,St. Thomas Mount,Broadway,27.6,1:45 PM,118,21
+R000143,48X,Egmore,Adyar,26.7,18:10,83,20
+R000432,45C,Egmore,Adyar,24.6,09:50,67,16
+R000241,368C,Ennore,Vadapalani,26.6,08:25,107,22
+R000269,245A,Tambaram,Gundy,5.9,20:45,23,36
+R000267,283B,Egmore,Adyar,24.9,7:25 PM,80,27
+R000095,447M,Chromepet,Chennai Central,20.6,14:25,81,42
+R000232,410,T. Naar,perambur,19.5,17:35,81,41
+R000176,261B,Navalur,Thiruvanmiyur,10.2,10:20,34,16
+R000462,84A,Guindy,Tambaram,8.1,10:40,32,13
+R000287,39,T. Nagar,Perambur,22.5,16:55,83,19
+R000004,137C,T. Nagar,Perambur,22.1,10:00,73,11
+R000043,85B,Koyambedu,Thoraipakkam,13.1,09:25,41,26
+R000164,444B,T. Nagar,Perambur,21.8,16:40,68,32
+R000424,180A,Guindy,Tambaram,8.3,12:00,27,25
+R000171,245B,Egmore,Adyar,27.2,15:25,79,18
+R000206,509,Tambaram,Gundy,5.8,09:50,19,31
+R000091,539,Egmore,Adyar,27.0,08:30,107,24
+R000366,18X,Vadapalani,Madhavaram,20.6,17:30,67,25
+R000201,471B,T. Nagar,Perambur,19.6,17:25,56,8
+R000160,563B,Egmore,Adyar,26.7,18:25,76,9
+R000173,377,Tambaram,Guindy,5.9,08:55,16,33
+R000429,404X,Guindy,Tambaram,7.8,9:45 AM,31,41
+R000222,527C,Tambaram,Guindy,6.2,16:40,19,37
+R000301,19X,Guindy,Tambaram,8.1,05:20,23,32
+R000442,148M,Tambaram,Guindy,5.9,13:50,17,22
+R000014,60,TAMBARAM,Guindy,6.3,13:05,26,22
+R000204,347,T. Nagar,Perambur,21.8,09:40,74,21
+R000382,568M,Ennore,Vadapalani,26.3,7:10 PM,78,22
+R000210,366C,Guindy,Tambaram,7.8,10:00,31,38
+R000472,185M,Tambaram,Guindy,5.7,13:15,17,12
+R000183,440M,Tambaram,Guindy,6.4,07:55,24,39
+R000492,588A,Tambaram,Guindy,6.1,11:20,19,24
+R000158,476C,Guindy,Tambaram,7.6,12:00,25,34
+R000199,406X,Egmore,Adyar,27.2,17:10,89,27
+R000321,468,Tambaram,Guindy,5.8,4:05 PM,18,32
+R000218,147C,Egmore,Adyar,27.0,16:15,83,41
+R000007,518,Tambaram,Guindy,5.6,17:00,20,26
+R000109,85,Guindy,Tambaram,7.9,19:35,34,41
+R000310,261,Guindy,Tambaram,8.8,14:15,36,30
+R000055,467M,Tambaram,Guindy,6.3,08:40,23,19
+R000036,5B,Porur,Kilpauk,27.7,08:15,91,14
+R000175,170,Guindy,Tambaram,8.2,08:40,35,14
+R000270,278,Guindy,Tambaram,8.5,19:55,32,33
+R000100,99A,T. Nagar,Perambur,20.8,2:45 PM,63,35
+R000331,333C,Navalur,Thiruvanmiyur,10.2,15:40,42,36
+R000421,96C,Tambaram,Guindy,6.0,16:15,18,11
+R000113,31,Tambaram,Guindy,6.2,13:35,24,30
+R000233,272M,Guindy,Tambaram,8.1,17:10,24,39
+R000129,288,T. Nagar, Perambur  ,20.4,17:30,60,18
+R000245,360M,Ennore,Vadapalani,25.2,08:35,71,8
+R000365,545,Porur,kilpauk,30.6,18:55,93,18
+R000408,489,T. Nagar,Perambur,21.0,09:55,84,16
+R000457,86C,Ennore,Vadapalani,26.1,16:15,88,36
+R000342,228M,Vadapalani,Madhavaram,20.3,13:35,82,29
+R000148,387,Ennore,Vadapalani,24.4,16:05,78,24
+R000388,33B,tambaram,Guindy,6.3,08:45,22,44
+R000024,18,Tambaram,Guindy,6.4,20:30,18,15
+R000099,344,Guduvanchery,Velachery,7.2,15:55,21,36
+R000190,428C,Guindy,Tambaram,7.7,09:10,24,39
+R000119,526M,T. Nagar,Perambur,20.4,20:15,70,10
+R000423,56A,T. NAGAR,Perambur,21.4,20:25,61,11
+R000487,71,Tambaram,Guindy,5.9,13:20,20,40
+R000268,79X,Chromepet,Chennai Central,21.0,11:20,73,43
+R000145,36M,Navalur,Thiruvanmiyur,9.1,13:35,26,30
+R000061,497A,Tambaram,guindy,6.4,11:25,19,21
+R000308,75M,Guindy,Tambaram,8.4,11:40,24,43
+R000400,557M,Tambaram,Guindy,6.0,11:55,23,43
+R000375,260,Tambaram,Guindy,5.8,8:15 AM,20,33
+R000152,245,T. Nagar,Perambur,20.7,17:05,68,29
+R000187,396,Tambaram,Guindy,5.8,18:00,19,31
+R000170,237,Guindy,Tambaram,8.1,06:45,32,32
+R000012,197C,Egmore,Adyar,26.1,17:25,95,24
+R000341,361M,Tambaram,Guindy,5.7,08:00,16,8
+R000266,182C,Tambaram,Guindy,5.9,12:05,19,15
+R000281,48X,Egmore,Adyar,24.1,14:10,66,27
+R000182,488,Egmore,Adyar,27.2,19:05,113,12
+R000313,241M,Vadapalani,Madhavaram,22.0,13:00,81,39
+R000127,457C,Navalur,Thiruvanmiyur,10.4,08:50,30,18
+R000205,403B,Guindy,Tambaram,7.9,20:15,33,21
+R000290,460,Tambaram,Guindy,5.9,18:55,21,19
+R000128,265X,Guindy,Tambaram,7.8,07:10,23,12
+R000358,385X,Tambaram,Guindy,5.9,17:05,24,28
+R000252,442B,Guindy,Tambaram,8.5,07:00,32,23
+R000058,413,St. Thomas Mount,Chromepet,7.5,19:20,24,36
+R000380,153C,Ennore,Vadapalani,24.4,08:30,96,25
+R000131,51M,Egmore,Adyar,25.8,16:25,83,20
+R000470,180C,Pallavaram,Porur,15.5,20:40,44,26
+R000238,233,Chromepet,Chennai Central,22.6,09:00,64,35
+R000304,519B,Egmore,Adyar,25.2,18:55,75,40
+R000385,68C,Navalur,Thiruvanmiyur,9.3,14:30,27,44
+R000075,509,Egmore,Adyar,27.7,09:35,105,13
+R000167,155C,T. Nagar,Perambur,20.6,19:00,57,19
+R000107,385,Tambaram,Guindy,5.8,18:30,19,8
+R000244,468C,Egmore,Adyar,24.7,20:25,71,16
+R000092,552C,Guindy,Tambaram,8.1,05:40,29,36
+R000371,552,Guindy,Tambaram,8.7,20:30,29,17
+R000302,376,Koyambedu,Thoraipakkam,11.9,16:45,38,23
+R000349,318,Tambaram,Guindy,5.6,18:05,18,8
+R000157,245A,T. Nagar,Perambur,20.3,17:30,72,44
+R000336,58,Egmore,Adyar,26.3,15:20,105,44
+R000086,431A,T. Nagar,Perambur,20.7,15:30,78,10
+R000191,302,Guduvanchery,Velachery,8.0,15:40,28,37
+R000040,243,Guindy,Tambaram,8.3,11:15,24,19
+R000112,377X,ST. THOMAS MOUNT,Chromepet,7.5,09:25,22,18
+R000376,334B,Egmore,Adyar,26.3,19:45,84,27
+R000354,516X,T. Nagar,Perambur,21.3,14:10,85,11
+R000430,261A,Vadapalani,Madhavaram,22.1,09:15,63,43
+R000005,314X,Guindy,Tambaram,8.2,08:25,22,27
+R000404,181X,St. Thomas Mount,Broadway,28.7,08:35,103,30
+R000105,598B,Egmore,ADYAR,,09:40,92,42
+R000333,36X,Egmore,Adyar,25.4,17:10,78,10
+R000441,9C,Guindy,Tambaram,8.1,17:20,27,37
+R000165,232X,Tambaram,Guindy,6.4,10:10,24,27
+R000106,53B,Egmore,Adyar,25.3,25:99,72,41
+R000242,383,Pallavaram,porur,14.9,09:05,53,26
+R000433,396, St. Thomas Mount  ,Chromepet,7.8,05:50,27,44
+R000254,24,egmore,Adyar,26.9,09:20,114,23
+R000263,51M,St. Thomas Mount,Broadway,26.4,13:00,89,29
+R000392,107C,Egmore,Adyar,25.7,18:25,83,21
+R000306,482B,Pallavaram,Porur,14.7,4:45 PM,60,39
+R000083,176M,Guindy,Tambaram,8.5,15:05,31,23
+R000428,466,Pallavaram,Porur,15.6,12:35,48,34
+R000072,28B,St. Thomas Mount,Chromepet,7.8,08:05,28,41
+R000088,546,Egmore,Adyar,24.5,09:45,101,20
+R000065,131M,T. Nagar,Perambur,20.6,21:45,71,25
+R000271,113,Porur,Kilpauk,27.3,12:05,116,10
+R000094,588,Pallavaram,Porur,15.7,15:10,59,26
+R000305,383A,Tambaram,Guindy,6.1,19:20,17,43
+R000275,2A,Pallavaram,Porur,16.3,08:25,63,43
+R000488,44,Guindy,Tambaram,8.4,16:45,24,37
+R000387,249,T. Nagar,Perambur,20.5,08:45,58,14
+R000315,355C,Chromepet,Chennai Central,22.7,15:00,66,32
+R000406,57M,Chromepet,Chennai Central,20.1,17:30,59,26
+R000154,470M,Guindy,Tambaram,8.5,20:35,34,44
+R000102,377A,Tambaram,Guindy,6.3,19:10,18,14
+R000335,238A,T. Nagar,Perambur,20.0,08:55,69,23
+R000006,307,Chromepet,Chennai Central,20.3,15:35,77,38
+R000045,387A,Guduvanchery,Velachery,8.1,14:30,32,10
+R000114,261A,T. Nagar,Perambur,20.4,12:50,60,40
+R000221,495,Tambaram,Guindy,5.6,15:00,19,33
+R000141,128M,Tambaram,Guindy,6.3,18:00,25,26
+R000211,463B,chromepet,Chennai Central,21.3,18:00,83,26
+R000134,578,Gundy,Tambaram,8.2,10:30,34,21
+R000262,182,Guindy,Tambaram,8.4,18:50,24,40
+R000279,14C,Tambaram,Guindy,6.0,17:05,18,31
+R000080,329,Guindy,Tambaram,8.7,16:20,36,34
+R000478,36,Egmore,Adyar,25.3,22:35,85,13
+R000116,93C,Tambaram,Guindy,5.8,14:30,19,44
+R000343,410B,Guindy,Tambaram,8.1,15:45,30,17
+R000378,158,Tambaram,Guindy,5.8,17:20,18,21
+R000207,439,Porur,Kilpauk,30.3,16:40,97,42
+R000185,236,Guduvanchery,Velachery,7.3,16:45,23,44
+R000322,202M,Guduvanchery,Velachery,7.4,12:35,25,28
+R000356,457C,Tambaram,Guindy,6.1,16:25,18,36
+R000466,270C,Guindy,Tambaram,8.2,10:00,33,11
+R000243,158C,Porur,Kilpauk,27.7,13:30,100,33
+R000394,341A,egmore,Adyar,25.6,17:55,96,14
+R000010,389C,T. Nagar,Perambur,20.7,09:55,57,42
+R000480,501B,Navalur,Thiruvanmiyur,9.3,17:35,33,29
+R000046,275C,T. Nagar,Peambur,19.5,13:10,60,22
+R000351,160A,Guindy,Tambaram,7.8,17:00,29,27
+R000413,229B,T. Nagar,Perambur,22.3,15:55,62,19
+R000498,408A,Koyambedu,Thoraipakkam,12.7,18:50,38,19
+R000037,488X,T. Nagar,Perambur,22.2,05:10,65,29
+R000049,574X,St Thomas Mount,Broadway,26.4,10:45,83,37
+R000299,497B,Tambaram,Guindy,6.1,19:40,18,42
+R000291,499C,Guindy,Tambaram,8.6,15:30,24,32
+R000314,155C,Guduvanchery,Velachery,7.7,08:25,24,21
+R000146,437C,Tambaram,Guindy,5.9,09:40,22,8
+R000123,390X,Guduvanchery,Velachery,7.7,19:45,29,31
+R000500,362B,Guindy,Tambaram,8.0,19:25,26,17
+R000474,578C,Tambaram,Guindy,5.9,07:05,19,34
+R000369,522X,Guindy,Tambaram,8.4,12:05,35,38
+R000316,408B,Guindy,Tambaram,8.1,18:25,27,39
+R000198,138C,Egmore,Adyar,25.4,19:40,87,26
+R000258,396X,Chromepet,Chennai Central,22.3,09:45,73,24
+R000140,1M,Vadapalani,Madhavaram,21.9,18:25,62,8
+R000464,543C,Guindy,Tambaram,8.5,06:50,34,14
+R000414,62B,T. Nagar,Perambur,19.5,1:25 PM,80,33
+R000108,492M,Koyambedu,Thoraipakkam,11.6,07:50,42,44
+R000009,520B,Egmore,Adyar,27.5,5:20 AM,84,28
+R000483,331,Guduvanchery,Velachery,7.4,08:20,24,33
+R000473,496,Ennore,Vadapalani,25.6,11:50,89,26
+R000459,561B,Guindy,Tambaram,7.9,13:50,24,20
+R000192,120C,Ennore,Vadapalani,23.6,10:10,82,18
+R000235,453,T. Nagar,Perambur,20.9,18:35,71,44
+R000022,348,Chromepet,Chennai Central,22.2,06:15,93,8
+R000469,580,Guindy,Tambaram,8.7,09:35,34,25
+R000273,404X,T. Nagar,Perambur,19.8,17:45,64,20
+R000426,230,Egmore,Adyar,,19:45,79,13
+R000490,349B,Egmore,Adyar,26.4,17:55,90,13
+R000445,381X,St. Thomas Mount,Chromepet,7.4,08:35,21,17
+R000079,76,Manali,Navalur,22.4,19:15,93,9
+R000330,548,Guindy,Tambaram,8.4,7:55 AM,28,36
+R000047,217A,Egmore,Adyar,24.5,19:15,71,25
+R000420,579C,TNagar,Perambur,22.3,15:30,71,22
+R000447,562,Guduvanchery,Velachery,8.0,18:25,25,37
+R000398,228,Manali,Navalur,24.1,17:40,70,8
+R000453,348X,Tambaram,Guindy,5.8,20:35,23,40
+R000220,536A,T. Nagar,Perambur,20.6,16:10,78,42
+R000448,49M,Tambaram,Guindy,6.4,11:30,19,27
+R000339,449X,Guindy,Tambaram,8.4,07:20,24,44
+R000250,251M,Koymbedu,Thoraipakkam,12.4,09:30,45,30
+R000136,4,Guduvanchery,Velachery,7.1,06:50,26,15
+R000202,469M,Ennore,Vadapalani,23.4,07:00,69,34
+R000452,515X,T. Nagar,Perambur,21.0,17:45,75,10
+R000111,304X,Chromepet,Chennai Central,21.2,4:35 PM,70,26
+R000489,400,Egmore,Adyar,24.4,19:35,82,36
+R000064,82M,Vadapalani,Madhavaram,22.2,17:05,71,34
+R000293,98X,Manali,Navalur,24.2,11:35,93,28
+R000093,417B,Tambaram,Guindy,5.9,9:20 AM,17,29
+R000246,23A,Tambaram,Guindy,5.8,15:25,25,30
+R000063,191A,Guindy,Tambaram,8.5,06:10,25,12
+R000001,387B,Koyambedu,Thoraipakkam,11.6,10:55,40,10
+R000028,46B,Pallavaram,Porur,14.2,08:25,,8
+R000496,315,Guduvanchery,Velachery,7.2,09:45,27,22
+R000251,445A,St. Thomas Mount,Broadway,27.4,18:15,102,27
+R000357,343A,Guindy,Tambaram,7.8,10:20,,21
+R000178,471B,Porur,Kilpauk,27.2,18:55,103,38
+R000188,23A,Tambaram,Guindy,5.9,12:35,17,19
+R000149,80,Guindy,Tambaram,8.5,09:15,25,33
+R000240,567,T. Nagar,Perambur,21.2,18:55,76,24
+R000449,349X,Tambaram,Guindy,6.2,15:55,21,41
+R000446,473M,Egmore,Adyar,27.2,06:55,114,34
+R000425,264C,Tambaram,Guindy,6.1,12:10,19,41
+R000159,562B,Guindy,Tambaram,8.8,08:30,32,35
+R000144,597A,Chromepet,Chennai Central,20.5,18:20,61,16
+R000274,247C,Chromepet,Chennai Central,21.1,18:10,58,9
+R000060,286,Egmore,ADYAR,26.0,09:10,97,36
+R000203,138,Tambaram,Guindy,5.7,18:50,19,15
+R000415,441,Guindy,Tambaram,8.4,11:55,24,41
+R000209,70,Guindy,Tambaram,8.4,08:10,28,31
+R000475,398,Tabaram,Guindy,6.0,18:10,25,17
+R000150,435M,Tambaram,Guindy,6.2,25:99,26,33
+R000124,186B,Chromepet,Chennai Central,20.1,13:20,61,23
+R000312,311,Ennore,Vadapalani,23.3,17:55,69,14
+R000017,8C,Koyambedu,Thoraipakkam,13.0,08:10,42,35
+R000225,175M,Egmore,Adyar,27.0,08:05,77,20
+R000450,596B,Egmore,Adyar,25.2,09:55,107,42
+R000230,453X,Koyambedu,Thoraipakkam,12.6,09:20,39,13
+R000309,23X,Guindy,Tambaram,7.6,09:40,23,30
+R000497,499B,T. Nagar,Perambur,21.5,12:30,70,13
+R000344,585,St. Thomas Mount,Chromepet,7.6,09:45,26,40
+R000403,49B,Tambaram,Guindy,6.3,10:20,26,27
+R000098,126C,Guindy,Tambaram,8.4,22:10,35,28
+R000126,149B,Guindy,Tambaram,8.0,18:35,34,12
+R000062,165C,T. Nagar,Perambur,20.3,21:50,68,23
+R000082,240A,Tambaram,Guindy,5.9,08:00,25,12
+R900001,122M,Egmore,Adyar,26.4,15:05,103,16
+R000325,214A,Guindy,Tambaram,8.0,11:00,23,23
+R000386,487M,Egmore,Adyar,27.5,19:55,111,20
+R000057,274C,Tambaram,Guindy,6.2,2:25 PM,20,33
+R000020,263A,Guindy,Tambaram,7.8,11:30,29,32
+R000087,353M,Tambaram,Guindy,5.9,05:30,24,28
+R000327,393,Tambaram,Guindy,5.8,08:00,22,25
+R000247,569C,Manali,Navalur,24.6,10:30,100,44
+R000138,547B,T. Nagar,Perambur,20.3,19:10,71,41
+R000317,24,Guindy,TAMBARAM,8.0,15:45,31,12
+R000035,355C,Guindy,Tambaram,8.3,22:05,25,29
+R000297,452M,Koyambedu,Thoraipakkam,12.8,08:05,44,23
+R000139,94B,Tambaram,Guindy,6.3,05:05,,40
+R000255,590C,Vadapalani,Madhavaram,21.2,15:10,64,41
+R000077,442B,Tambaram,Guindy,6.4,06:10,22,29
+R000440,301A,Guduvanchery,Velachery,7.1,18:55,27,40
+R000027,386,Navalur,Thiruvanmiyur,9.6,19:40,35,27
+R000289,159C,Egmore,Adyar,25.0,08:20,97,39
+R000044,347M,Guindy,Tambaram,7.9,11:15,28,39
+R000097,95C,Tambaram,Guindy,5.8,16:05,19,25
+R000084,529C,Guindy,Tambaram,8.4,11:45 AM,31,21
+R000253,101X,Chromepet,Chennai Central,22.3,18:40,74,32
+R000367,542X,Guindy,Tambaram,7.6,21:10,31,38
+R000362,132C,Tambaram,Guindy,5.9,09:20,24,30
+R000186,137,Vadapalani,Madhavaram,20.5,17:25,69,8
+R000074,95A,T. Nagar,Perambur,21.3,10:40,63,18
+R000374,79X,Egmore,Adyar,24.3,18:40,77,17
+R000249,49M,Tambaram,Guindy,6.0,16:50,20,8
+R000407,499,T. Nagar,Perambur,19.5,09:15,58,9
+R000402,425A,Porur,Kilpauk,29.2,7:45 AM,96,43
+R000248,511M,Ennore,Vadapalani,24.4,16:15,76,39
+R000393,370M,Tambaram,GUINDY,6.2,07:35,,44
+R000234,262,Guindy,Tambaram,7.7,17:05,32,44
+R000272,272M,Tambaram,Guindy,5.8,11:10,21,39
+R000435,181B,Guindy,Tambaram,7.7,21:35,28,38
+R000137,16C,Egmore,Adyar,27.0,15:10,86,42
+R000431,251,Egmore,Adyar,24.8,18:25,92,12
+R000296,509X,Guindy,Tambaram,8.2,11:00,29,14
+R000050,452M,Chrompet,Chennai Central,21.5,20:15,82,37
+R000208,577A,T. Nagar,Perambur,22.1,15:45,63,36
+R000486,549B,t. nagar,Perambur,22.3,19:05,65,16
+R000484,527,Porur,Kilpauk,30.3,17:15,100,12
+R000133,122M,Egmore,Adyar,26.4,15:05,103,16
+R000051,4A,t. nagar,Perambur,22.1,19:05,80,21
+R000239,577X,Tambaram,Guindy,6.2,19:35,22,19
+R000053,15,Tambaram,Guindy,6.2,17:40,22,9
+R000081,110,Guindy,Tambaram,8.1,16:55,33,9
+R000451,120M,Tambaram,Guindy,6.3,18:20,19,36
+R000032,137B,Guduvanchery,Veachery,7.6,14:10,29,36
+R000122,363X,St. Thomas Mount,Broadway,28.3,1:25 PM,83,33
+R000212,139B,Pallavaram,Porur,14.8,09:30,58,13
+R000352,22B,Porur,kilpauk,27.1,12:55,80,41
+R000455,470,Manali,Navalur,22.7,21:40,68,28
+R000303,368,Vadapalani,Madhavaram,20.2,07:30,60,42
+R000197,209B,St. Thomas Mount,Broadway,26.1,09:05,106,36
+R000089,264M,Guindy,Tambaram,7.9,17:35,31,44
+R000326,519M,Tambaram,Guindy,6.4,10:10,21,8
+R000324,514B,Guindy, Tambaram  ,8.5,21:20,25,26
+R000256,536M,St. Thomas Mount,Broadway,28.0,10:25,102,41
+R000381,146,Porur,Kilpauk,30.0,20:05,92,19
+R000059,222B,Tambaram,Guindy,5.7,17:40,18,11
+R000034,111M,Pallavaram,Porur,16.3,08:45,50,43
+R000039,365M,Pallavaram,Porur,14.4,12:10,58,32
+R000360,369M,Chromepet,Chennai Central,21.7,09:35,67,13
+R000052,174M,Guindy,Tambaram,8.6,20:55,26,26
+R000364,129B,Guindy,Tambaram,7.9,08:45,34,38
+R000427,107M,Pallavaram,Porur,16.2,16:05,48,17
+R000261,410C,T. Nagar,Perambur,20.0,11:35,62,19
+R000103,200X,Tambaram,Guindy,6.2,20:40,20,31
+R000196,6,Tambaram,Guindy,5.7,07:15,21,27
+R000168,313B,Vadapalani,Madhavaram,19.4,20:20,82,12
+R000294,327X,Guindy,Tambaram,7.8,08:45,32,36
+R000117,457,T. Nagar,Perambur,21.0,12:00,73,17
+R000125,414X,St. Thomas Mount,Broadway,26.8,20:35,82,40
+R000405,10M,Guindy,Tambaram,8.8,08:10,24,44
+R000219,275X,Chromepet,Chennai Central,20.2,17:00,62,11
+R000288,558M,Vadapalani,Madhavaram,22.2,08:25,61,31
+R000320,179B,Tambaram,Guindy,6.1,06:20,21,21
+R000048,276M,Tambaram,Guindy,5.7,19:50,17,36
+R000214,56,Vadapalani,madhavaram,21.7,09:50,64,44
+R000495,37M,vadapalani,Madhavaram,21.5,20:35,60,34
+R000096,187B,St. Thomas Mount,Broadway,27.7,08:55,86,29
+R000434,138A,Navalur,Thiruvanmiyur,9.3,06:55,37,26
+R000163,340X,Egmore,Adyar,26.8,15:30,75,20
+R000264,187C,Chromepet,Chennai Central,23.2,14:20,80,10
+R000361,97M,Tambaram,Guindy,5.6,20:35,23,25
+R000076,168M,Tambaram,Guindy,6.2,18:30,17,40
+R000467,186C,T. Nagar,Perambur,21.4,09:50,68,44
+R000300,108M,Tambaram,Guindy,5.8,19:35,25,30
+R000023,513X,St. Thomas Mount,Broadway,27.2,07:40,75,44
+R000073,309B,Guindy,Tambaram,8.7,11:45,33,13
+R000494,558,Tambaram,Guindy,6.3,10:50,17,34
+R000016,552B,Egmore,Adyar,26.6,16:15,106,32
+R000169,136M,Tambaram,Guindy,5.6,13:30,18,41

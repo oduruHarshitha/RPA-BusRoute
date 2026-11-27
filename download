@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Large generated inputs and run outputs (recreate with the commands in the README)
+data/
+output/
+
+# Excel lock files
+~$*
+
+# UiPath local state (keep your .xaml files and project.json)
+.local/
+.objects/
+.screenshots/
+.settings/
+.project/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
